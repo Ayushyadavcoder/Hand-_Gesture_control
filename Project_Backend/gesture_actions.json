@@ -1,0 +1,10 @@
+{
+    "finger1": "left_click",
+    "finger2": "move",
+    "finger3": "right_click",
+    "thumbsup": "volume_up",
+    "thumbsdown": "volume_down",
+    "palm": "pause",
+    "closefist": "play",
+    "verticalpalm": "alt_tab"
+}

@@ -1,0 +1,13 @@
+# Frontend
+Project_Frontend/node_modules/
+Project_Frontend/dist/
+Project_Frontend/.env
+
+# Backend
+Project_Backend/__pycache__/
+Project_Backend/*.pyc
+Project_Backend/dataset/
+
+# General
+.DS_Store
+*.log
