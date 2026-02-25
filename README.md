@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hand Gesture Control System
 
 Control your computer with hand gestures using a webcam, MediaPipe, and a trained KNN model.
@@ -76,3 +77,7 @@ uvicorn main:app --reload
 ```
 
 Then go to the **Gesture Library** tab to map your new gesture to an action.
+=======
+# Hand_Gesture_Web_UI
+A web dashboard where you can control various functions using hand gestures,
+>>>>>>> 35525960b38fd6dd6e2351b5561e1735d6506450
